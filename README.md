@@ -1,12 +1,12 @@
 # Banking Customer & Loan Portfolio Analysis
 
-**Data Analysis Portfolio Project | R & RStudio**
+**Data Analytics Portfolio Project | R & RStudio**
 
 ## Project Overview
 
-This project focuses on analyzing banking customer profiles, account characteristics, and loan portfolio data using R.
+This project analyzes simulated banking data to explore customer profiles, account characteristics, credit scores, and loan portfolio performance.
 
-The objective is to explore customer financial profiles, understand account distributions, evaluate loan characteristics, and identify key patterns through statistical summaries and data visualization.
+The analysis aims to identify patterns in customer financial profiles, examine loan distribution and characteristics, and generate insights through data cleaning, exploratory data analysis (EDA), statistical summaries, and data visualization.
 
 **Dataset Disclaimer:** All datasets used in this project are simulated sample data and do not represent actual bank records or real customer information.
 
@@ -23,57 +23,39 @@ The objective is to explore customer financial profiles, understand account dist
 
 ## Tools & Technologies
 
-- R
-- RStudio
-- tidyverse
-- ggplot2
-- janitor
-- lubridate
+- **Programming Language:** R
+- **Development Environment:** RStudio
+- **Data Manipulation:** tidyverse, janitor
+- **Data Visualization:** ggplot2
+- **Date Processing:** lubridate
 
-## Analysis Performed
+## Analysis Scope
 
-1. Data inspection and data quality checks
-2. Data cleaning and preparation
-3. Exploratory Data Analysis (EDA)
-4. Customer credit score segmentation
-5. Account balance analysis
-6. Customer account distribution analysis
-7. Loan portfolio analysis
-8. Loan interest rate analysis
-9. Customer-level financial profiling
-10. Data visualization
+### 1. Data Preparation
+- Data inspection and structure assessment
+- Data quality checks
+- Data cleaning and preparation
+
+### 2. Customer Analysis
+- Customer demographic and financial profiling
+- Credit score segmentation
+- Customer account distribution
+- Account balance analysis
+
+### 3. Loan Portfolio Analysis
+- Loan distribution and portfolio value
+- Loan amount analysis
+- Loan interest rate analysis
+- Customer-level loan profiling
+
+### 4. Data Visualization
+- Statistical summaries
+- Exploratory data visualizations
+- Analytical reporting
 
 ## Key Findings
 
-- Analyzed 50,000 customer records.
-- Identified 75,000 accounts and 100,000 cards.
-- Analyzed 30,000 loan records from 22,586 customers.
-- Total loan portfolio value reached approximately **USD 4.50 billion**.
-- Average loan amount was approximately **USD 150,089**.
-- Average loan interest rate was approximately **8.51%**.
-- Customers in the Poor credit category represented approximately 50.8% of the customer dataset.
-
-## Project Structure
-
-```text
-Banking-Customer-Loan-Portfolio-Analysis/
-│
-├── data/
-├── scripts/
-│   └── 01_data_understanding.R
-├── output/
-├── report/
-│   ├── figures/
-│   └── portfolio_report.html
-└── README.md
-```
-
-## Project Report
-
-See the [Portfolio Analysis Report](report/portfolio_report.html) for the analysis summary and visualizations.
-
-## Author
-
-**Wilma Tri Andayani**
-
-Data Analysis Portfolio Project
+- Analyzed **50,000 customer records**.
+- Identified **75,000 accounts** and **100,000 cards**.
+- Analyzed **30,000 loan records** from **22,586 customers**.
+- Total
