@@ -1,0 +1,2 @@
+total_loans,total_customers,total_loan_amount,average_loan_amount,median_loan_amount,minimum_loan_amount,maximum_loan_amount,average_interest_rate,median_interest_rate
+30000,22586,4502670498.1,150089.01660333332,150571.3,1010.16,299975.47,8.507418333333334,8.51
