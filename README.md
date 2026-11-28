@@ -58,4 +58,73 @@ The analysis aims to identify patterns in customer financial profiles, examine l
 - Analyzed **50,000 customer records**.
 - Identified **75,000 accounts** and **100,000 cards**.
 - Analyzed **30,000 loan records** from **22,586 customers**.
-- Total
+- Total loan portfolio value reached approximately **USD 4.50 billion**.
+- Average loan amount was approximately **USD 150,089**.
+- Average loan interest rate was approximately **8.51%**.
+- Customers in the Poor credit category represented approximately **50.8%** of the customer dataset.
+
+## Project Outputs
+
+The project generates:
+
+- Cleaned and preprocessed banking datasets
+- Data quality assessment results
+- Statistical summary tables
+- Six PNG data visualizations
+- HTML analytical report
+
+## Data Visualizations
+
+The following visualizations present key findings from the customer, account, and loan portfolio analyses.
+
+### Customer & Credit Profile
+
+![Credit Score Distribution](report/figures/credit_score_distribution.png)
+
+### Account Analysis
+
+![Accounts per Customer](report/figures/accounts_per_customer.png)
+
+![Average Balance by Account Type](report/figures/average_balance_by_account_type.png)
+
+### Loan Portfolio Analysis
+
+![Loans per Customer](report/figures/loans_per_customer.png)
+
+![Loan Amount by Credit Score](report/figures/loan_amount_by_credit_score.png)
+
+![Interest Rate Distribution](report/figures/interest_rate_distribution.png)
+
+## Repository Structure
+
+```text
+Banking-Customer-Loan-Portfolio-Analysis/
+├── data/
+├── scripts/
+│   └── 01_data_understanding.R
+├── output/
+├── report/
+│   ├── figures/
+│   │   ├── accounts_per_customer.png
+│   │   ├── average_balance_by_account_type.png
+│   │   ├── credit_score_distribution.png
+│   │   ├── interest_rate_distribution.png
+│   │   ├── loan_amount_by_credit_score.png
+│   │   └── loans_per_customer.png
+│   └── portfolio_report.html
+└── README.md
+```
+
+## Project Report
+
+Explore the full analysis and visualizations in the [Banking Customer & Loan Portfolio Analysis Report](report/portfolio_report.html).
+
+## Disclaimer
+
+This project uses simulated banking data for educational, data exploration, and portfolio development purposes. The findings do not represent actual banking institutions, customers, or financial transactions.
+
+## Author
+
+**Wilma Tri Andayani**
+
+Data Analytics Portfolio Project
